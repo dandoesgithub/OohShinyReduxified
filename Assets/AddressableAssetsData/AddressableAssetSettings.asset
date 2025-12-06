@@ -15,7 +15,7 @@ MonoBehaviour:
   m_DefaultGroup: 1f542e6c2e07dfe42b3f7ec8e34ba9bb
   m_currentHash:
     serializedVersion: 2
-    Hash: 97ac466f4363bc0b8c826f0e757cd276
+    Hash: 00000000000000000000000000000000
   m_OptimizeCatalogSize: 0
   m_BuildRemoteCatalog: 0
   m_BundleLocalCatalog: 0
@@ -46,6 +46,12 @@ MonoBehaviour:
   m_GroupAssets:
   - {fileID: 11400000, guid: 68fcc47d7efcd4748b66273c45d9583e, type: 2}
   - {fileID: 11400000, guid: 74453775a15955f4bad265e6966067a2, type: 2}
+  - {fileID: 11400000, guid: 7cf1335e8ec9dd64992b0d6a746e9f49, type: 2}
+  - {fileID: 11400000, guid: 73a00900f81839e4d8ae75d78c356f96, type: 2}
+  - {fileID: 11400000, guid: 0b42616f5e7bf5148bc9cf1e29aa2b71, type: 2}
+  - {fileID: 11400000, guid: 7defc68347aecea4784f5138542cc32e, type: 2}
+  - {fileID: 11400000, guid: 1a88c06ca110b7542a1b594bdc6b92e5, type: 2}
+  - {fileID: 11400000, guid: 8f860370db4d67b4fad63ff3e04c1d55, type: 2}
   m_BuildSettings:
     m_CompileScriptsInVirtualMode: 0
     m_CleanupStreamingAssetsAfterBuilds: 1
@@ -63,6 +69,20 @@ MonoBehaviour:
         m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
       - m_Id: fe3c7826f0e98004d8d82d8af7708fab
         m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: c147a55f1f944ec4f8e2879ec94f0dbf
+        m_Value: ServerData/[BuildTarget]
+      - m_Id: e0b5ebca300fafd49a4bedcf41bd96bd
+        m_Value: http://[PrivateIpAddress]:[HostingServicePort]
+    - m_InheritedParent: 
+      m_Id: 7a7a51b93d595be4c9e4caa7e50f91b2
+      m_ProfileName: OohShiny
+      m_Values:
+      - m_Id: fefea0850a28ca54796b603c9bddc83e
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: b6215f5ad13c09f45bf6cceca44e340e
+        m_Value: Library/com.unity.addressables/aa/Windows/StandaloneWindows64
+      - m_Id: fe3c7826f0e98004d8d82d8af7708fab
+        m_Value: '{SpaceWarpPaths.OohShiny}/addressables/StandaloneWindows64'
       - m_Id: c147a55f1f944ec4f8e2879ec94f0dbf
         m_Value: ServerData/[BuildTarget]
       - m_Id: e0b5ebca300fafd49a4bedcf41bd96bd
@@ -87,6 +107,11 @@ MonoBehaviour:
   m_LabelTable:
     m_LabelNames:
     - default
+    - parts_data
+    - celestial_bodies
+    - scienceExperiment
+    - missions
+    - techNodeData
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 4676cb50dd890ac4bbbaf6b7662cd451, type: 2}
